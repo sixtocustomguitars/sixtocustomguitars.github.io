@@ -7,6 +7,16 @@
 <meta name="description" content="Unieke elektrische gitaren, met de hand gebouwd in Blaasveld uit gerecupereerd hout. Samen met jou ontworpen, rond hoe jij speelt.">
 <meta property="og:title" content="Sixto Custom Guitars — Handgebouwde elektrische gitaren, op maat">
 <meta property="og:description" content="Unieke elektrische gitaren, met de hand gebouwd in Blaasveld uit gerecupereerd hout. Samen met jou ontworpen, rond hoe jij speelt.">
+<link rel="canonical" href="https://sixtocustomguitars.github.io/nl/">
+<link rel="alternate" hreflang="en" href="https://sixtocustomguitars.github.io/">
+<link rel="alternate" hreflang="nl" href="https://sixtocustomguitars.github.io/nl/">
+<link rel="alternate" hreflang="x-default" href="https://sixtocustomguitars.github.io/">
+<meta property="og:image" content="https://sixtocustomguitars.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://sixtocustomguitars.github.io/nl/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -383,6 +393,7 @@
     .collage{ height:clamp(340px, 62vw, 460px); order:-1; }
     .about-img{ max-width:560px; }
   }
+  @media (max-width:980px){ header nav a.nav-extra{ display:none; } }
   /* phones */
   @media (max-width:640px){
     header nav a:not(.lang):not(:nth-last-child(2)){ display:none; }
@@ -449,6 +460,7 @@
   <nav>
     <a href="#custom">Op maat</a>
     <a href="#process">Werkwijze</a>
+    <a class="nav-extra" href="#service">Herstellingen</a>
     <a href="#story">Over mij</a>
     <a href="#contact">Gesprek</a>
     <a class="lang" href="../" hreflang="en" onclick="try{localStorage.setItem('sixto-lang','en')}catch(x){}">EN</a>
@@ -465,7 +477,7 @@
       <span>Hou je van gitaren?</span>
     </div>
     <h1 class="hero-main">A tool built from wood.<br><em>Soul included.</em></h1>
-    <p class="hero-sub">Ik bouw unieke elektrische gitaren met de hand, in mijn kleine werkplaats. Geen catalogus, geen standaardmodellen. Elke gitaar begint bij een speler en een stuk gerecupereerd hout, allebei met een eigen verhaal. Van daaruit bouw ik iets dat helemaal van jou is. <em>A tool first. Soul on top.</em></p>
+    <p class="hero-sub">Ik bouw unieke elektrische gitaren met de hand in mijn kleine werkplaats. Geen catalogus, geen standaardmodellen. Elke gitaar begint bij een speler en een stuk gerecupereerd hout, allebei met een eigen verhaal. Van daaruit bouw ik iets dat helemaal van jou is. <em>A tool first. Soul on top.</em></p>
     <div class="hero-cta">
       <a class="cta-btn" href="#contact">Laten we praten</a>
       <a class="ghost-btn" href="#process">Zo werkt het</a>
@@ -654,9 +666,9 @@
   <p class="intro">Je zit nergens aan vast, en ik ga je niets aanpraten. Vertel hoe je speelt en waar je van droomt. Een half idee is ook goed.</p>
 
   <form class="contact-form" onsubmit="return sixtoSendMail(event)">
-    <input type="text" id="cf-name" placeholder="Je naam" autocomplete="name" required>
-    <input type="email" id="cf-email" placeholder="Je e-mailadres" autocomplete="email" required>
-    <textarea id="cf-message" rows="6" placeholder="Hoe speel je? Wat mist je huidige gitaar? Heb je al een vorm, houtsoort of kleur in gedachten? Ruwe ideeën zijn prima." required></textarea>
+    <input type="text" id="cf-name" placeholder="Je naam" aria-label="Je naam" autocomplete="name" required>
+    <input type="email" id="cf-email" placeholder="Je e-mailadres" aria-label="Je e-mailadres" autocomplete="email" required>
+    <textarea id="cf-message" aria-label="Je bericht" rows="6" placeholder="Hoe speel je? Wat ontbreekt er aan je huidige gitaar? Heb je al een vorm, houtsoort of kleur in gedachten? Ruwe ideeën zijn prima." required></textarea>
     <button type="submit" class="cta-btn">Verstuur bericht</button>
   </form>
   <p class="form-note">Je mailprogramma opent met je bericht al ingevuld. Het vertrekt pas als jij op verzenden drukt. Je tekst blijft op dit toestel bewaard, dus je verliest niets.</p>
@@ -726,7 +738,7 @@ function sixtoCopyOld(txt){
 </script>
 
 <footer>
-  <div>© Sixto Custom Guitars</div>
+  <div>© 2026 Sixto Custom Guitars</div>
   <div>Handgebouwd in Blaasveld</div>
 </footer>
 
