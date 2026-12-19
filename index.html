@@ -8,6 +8,16 @@
 <meta name="description" content="One-of-one electric guitars, built by hand from reclaimed wood in Blaasveld, Belgium. Designed together with you, around the way you play.">
 <meta property="og:title" content="Sixto Custom Guitars — Handbuilt Electric Guitars, Made to Measure">
 <meta property="og:description" content="One-of-one electric guitars, built by hand from reclaimed wood in Blaasveld, Belgium. Designed together with you, around the way you play.">
+<link rel="canonical" href="https://sixtocustomguitars.github.io/">
+<link rel="alternate" hreflang="en" href="https://sixtocustomguitars.github.io/">
+<link rel="alternate" hreflang="nl" href="https://sixtocustomguitars.github.io/nl/">
+<link rel="alternate" hreflang="x-default" href="https://sixtocustomguitars.github.io/">
+<meta property="og:image" content="https://sixtocustomguitars.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://sixtocustomguitars.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -384,6 +394,7 @@
     .collage{ height:clamp(340px, 62vw, 460px); order:-1; }
     .about-img{ max-width:560px; }
   }
+  @media (max-width:980px){ header nav a.nav-extra{ display:none; } }
   /* phones */
   @media (max-width:640px){
     header nav a:not(.lang):not(:nth-last-child(2)){ display:none; }
@@ -450,6 +461,7 @@
   <nav>
     <a href="#custom">Made to measure</a>
     <a href="#process">How it works</a>
+    <a class="nav-extra" href="#service">Repairs</a>
     <a href="#story">About</a>
     <a href="#contact">Talk</a>
     <a class="lang" href="nl/" hreflang="nl" onclick="try{localStorage.setItem('sixto-lang','nl')}catch(x){}">NL</a>
@@ -466,7 +478,7 @@
       <span>Do you love guitars?</span>
     </div>
     <h1 class="hero-main">A tool built from wood.<br><em>Soul included.</em></h1>
-    <p class="hero-sub">I build one-of-a-kind electric guitars by hand in my small workshop. No catalogue, no standard models. Every guitar starts with a player and a piece of reclaimed wood, each with a story to tell. From there, I build something that's entirely their own. A tool first. Soul on top.</p>
+    <p class="hero-sub">I build one-of-a-kind electric guitars by hand in my small workshop. No catalogue, no standard models. Every guitar starts with a player and a piece of reclaimed wood, both with a story of their own. From there, I build something that's entirely their own. A tool first. Soul on top.</p>
     <div class="hero-cta">
       <a class="cta-btn" href="#contact">Start the conversation</a>
       <a class="ghost-btn" href="#process">How it works</a>
@@ -638,7 +650,7 @@
   <div class="story-text">
     <div class="eyebrow">About the maker</div>
     <h2 class="h2" style="max-width:18ch; margin-bottom:22px;">From a renovation to a workshop</h2>
-    <p>During Covid I renovated a house that had belonged to a carpenter. Besides a lot of MDF he had left behind, the renovation released the structural timber of its timber frame. My discovery of wood came more or less with the purchase of the house, and I found out how much I love working with my hands. I took down the garden house that came with it, moved it and rebuilt it as my workshop, and some of its wood now lives on in my guitars. I had played in bands for years, and like many of my generation I taught myself a new skill from YouTube: building guitars.</p>
+    <p>During Covid I renovated a house that had belonged to a carpenter. Besides a lot of MDF he had left behind, the renovation freed up the old structural timber of the timber frame. My discovery of wood came more or less with the purchase of the house, and I found out how much I love working with my hands. I took down the garden house that came with it, moved it and rebuilt it as my workshop, and some of its wood now lives on in my guitars. I had played in bands for years, and like many of my generation I taught myself a new skill from YouTube: building guitars.</p>
     <p>Six years later the hours are in. I have been to workshops in Flanders and the Netherlands, visited guitar building shops and gathered a lot of knowledge. Since December 2021 I haven't stopped building, repairing and rebuilding, my earliest builds included.</p>
     <p>Along the way I realised this was not an end point but a beginning. Every build has to contain at least one new element, feature or experiment. My journey has only just started, and I can't wait to get going with the ideas that come my way.</p>
     <p>The wood is where each guitar starts telling its own story: an old wooden floor, reclaimed beams, material that had already lived a life before it became a guitar.</p>
@@ -657,9 +669,9 @@
   <p class="intro">No obligation, no sales pitch. Tell me how you play and what you are dreaming of. Rough ideas are welcome.</p>
 
   <form class="contact-form" onsubmit="return sixtoSendMail(event)">
-    <input type="text" id="cf-name" placeholder="Your name" autocomplete="name" required>
-    <input type="email" id="cf-email" placeholder="Your email" autocomplete="email" required>
-    <textarea id="cf-message" rows="6" placeholder="How do you play? What does your current guitar lack? Any shape, wood or colour in mind? Rough ideas are fine." required></textarea>
+    <input type="text" id="cf-name" placeholder="Your name" aria-label="Your name" autocomplete="name" required>
+    <input type="email" id="cf-email" placeholder="Your email" aria-label="Your email" autocomplete="email" required>
+    <textarea id="cf-message" aria-label="Your message" rows="6" placeholder="How do you play? What does your current guitar lack? Any shape, wood or colour in mind? Rough ideas are fine." required></textarea>
     <button type="submit" class="cta-btn">Send message</button>
   </form>
   <p class="form-note">Opens your email app with everything filled in. Nothing is sent automatically; you stay in control until you press send.</p>
@@ -729,7 +741,7 @@ function sixtoCopyOld(txt){
 </script>
 
 <footer>
-  <div>© Sixto Custom Guitars</div>
+  <div>© 2026 Sixto Custom Guitars</div>
   <div>Handbuilt in Blaasveld, Belgium</div>
 </footer>
 
