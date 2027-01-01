@@ -159,12 +159,13 @@ window.sixtoGa=window.sixtoGa||function(u){window.location.href=u;};
 function bewaar(){try{localStorage.setItem('sixto-cf',JSON.stringify({n:el('cf-name').value,m:el('cf-email').value,t:el('cf-message').value,s:soort()}));}catch(x){}}
 function kies(v){var r=document.querySelector('input[name=soort][value="'+v+'"]');if(r)r.checked=true;el('cf-message').placeholder=SX.ph[soort()];}
 function sixtoMsg(){bewaar();var n=el('cf-name').value.trim(),s=SX.s[soort()];return {subject:SX.o+' — '+n+' ('+s+')',body:SX.n+': '+n+'\n'+SX.m+': '+el('cf-email').value.trim()+'\n'+SX.k+': '+s+'\n\n'+el('cf-message').value.trim()};}
-function sixtoSendMail(e){e.preventDefault();var m=sixtoMsg();sixtoGa('mailto:sixtocustomguitars@gmail.com?subject='+encodeURIComponent(m.subject)+'&body='+encodeURIComponent(m.body));return false;}
+function sixtoSendMail(e){e.preventDefault();tel('mail');var m=sixtoMsg();sixtoGa('mailto:sixtocustomguitars@gmail.com?subject='+encodeURIComponent(m.subject)+'&body='+encodeURIComponent(m.body));return false;}
 function klaar(){return el('cf').reportValidity();}
-function sixtoGmail(){if(!klaar())return;var m=sixtoMsg();window.open('https://mail.google.com/mail/?view=cm&fs=1&to=sixtocustomguitars@gmail.com&su='+encodeURIComponent(m.subject)+'&body='+encodeURIComponent(m.body),'_blank','noopener');}
+function tel(w){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'contact-'+w,title:'Contact: '+w,event:true});}catch(e){}}
+function sixtoGmail(){if(!klaar())return;tel('gmail');var m=sixtoMsg();window.open('https://mail.google.com/mail/?view=cm&fs=1&to=sixtocustomguitars@gmail.com&su='+encodeURIComponent(m.subject)+'&body='+encodeURIComponent(m.body),'_blank','noopener');}
 function kopie(txt){var oud=function(){var a=document.createElement('textarea');a.value=txt;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');}catch(x){}a.remove();};return navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(txt).catch(oud):(oud(),Promise.resolve());}
-function sixtoCopy(b){if(!klaar())return;var m=sixtoMsg(),was=b.textContent;kopie(m.subject+'\n\n'+m.body).then(function(){b.textContent=SX.kok;setTimeout(function(){b.textContent=was;},2500);});}
-function sixtoInsta(b){if(!klaar())return;var m=sixtoMsg(),was=b.textContent;kopie(m.body);b.textContent=SX.igok;setTimeout(function(){b.textContent=was;},6000);window.open('https://ig.me/m/sixtocustomguitars','_blank','noopener');}
+function sixtoCopy(b){if(!klaar())return;tel('kopie');var m=sixtoMsg(),was=b.textContent;kopie(m.subject+'\n\n'+m.body).then(function(){b.textContent=SX.kok;setTimeout(function(){b.textContent=was;},2500);});}
+function sixtoInsta(b){if(!klaar())return;tel('instagram');var m=sixtoMsg(),was=b.textContent;kopie(m.body);b.textContent=SX.igok;setTimeout(function(){b.textContent=was;},6000);window.open('https://ig.me/m/sixtocustomguitars','_blank','noopener');}
 (function(){try{var d=JSON.parse(localStorage.getItem('sixto-cf')||'null');if(d){el('cf-name').value=d.n||'';el('cf-email').value=d.m||'';el('cf-message').value=d.t||'';if(d.s)kies(d.s);}}catch(x){}
 el('cf').addEventListener('input',bewaar);el('cf').addEventListener('change',function(){kies(soort());bewaar();});
 document.addEventListener('click',function(e){var a=e.target.closest('[data-soort]');if(a){kies(a.dataset.soort);bewaar();}});
